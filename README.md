@@ -28,3 +28,6 @@ Libraries: Scikit-Learn (for pipelines, normalization, imputation)
 Models: Random Forest, Gradient Boosting, XGBoost
 Optimization: SLSQP
 Data Volume: ~18,000 listings across 7 source tables
+
+The necessary datasets can be found at this link : https://www.kaggle.com/datasets/tonygordonjr/zillow-real-estate-data/data?select=property_listings.csv 
+ALL 7 CSVs MUST BE LOADED FOR SUCCESSFUL IMPLEMENTATION
